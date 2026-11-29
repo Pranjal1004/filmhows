@@ -18,7 +18,7 @@ A free film & series tracker for world-cinema lovers — log what you watch, rea
 
 ## About
 
-Filmhows started as a world-cinema community on Instagram (120K+ followers) sharing films from Korea to Iran to Brazil. The **Filmhows app** is the next step: a place where that community can track everything they watch and see their taste mapped across the world.
+Filmhows started as a world-cinema community on Instagram (120K+ followers) sharing films from Hollywood to Bollywood. The **Filmhows app** is the next step: a place where that community can track everything they watch and see their taste mapped across the world.
 
 No download needed — it runs in any browser and can be added to the home screen like a native app.
 
